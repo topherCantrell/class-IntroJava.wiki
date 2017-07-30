@@ -1,4 +1,4 @@
-TODO Expound from the email discussion with Melissa
+TODO Expound on the email discussion with Melissa
 
 
 You found the answer about the constructor. The "static" methods in a class have full access to the "private" members. If the constructors are all private then only a static method in the class can create objects.
